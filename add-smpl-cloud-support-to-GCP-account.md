@@ -33,4 +33,6 @@ Role assignment is tedious so we've automated it.
 
 3. Run the script: `./client-add-smpl-support.sh 2>&1 | bash | tee /tmp/smpl-users-roles.out`
 
-That's it. You've onboarded your support personnel. Please send them an email to let them know these steps finished and you're ready for the next few steps.
+---
+
+That's it. You've onboarded your support personnel. Please send them an email to let them know these steps finished and you're ready for the next steps.
